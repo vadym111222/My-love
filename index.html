@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Листи від твого буся ❤️</title>
+    <style>
+        body {
+            background: #fff0f5;
+            font-family: "Arial", sans-serif;
+            color: #4a2c47;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .message-box {
+            background: #ffe6f0;
+            border-radius: 15px;
+            padding: 30px 40px;
+            box-shadow: 0 6px 12px rgba(74, 44, 71, 0.15);
+            max-width: 500px;
+            font-size: 1.3rem;
+            line-height: 1.5;
+        }
+        .day {
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+            color: #b3477f;
+        }
+        .signature {
+            margin-top: 25px;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: #9a4a71;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <h1>Привіт, кохана ❤️</h1>
+    <div class="message-box">
+        <div class="day" id="day"></div>
+        <div id="message"></div>
+        <div class="signature">Твій буся ❤️</div>
+    </div>
+    <footer>10 серпня — день, коли все почалося 💫</footer>
+
+    <script>
+        const messages = [
+            "Сьогодні рівно місяць з тобою. І це був найкращий місяць.",
+            "Ти неймовірна. Я все більше в цьому переконуюсь.",
+            "Я ловлю себе на думці, що часто усміхаюсь, думаючи про тебе.",
+            "Дякую, що ти є. Просто є.",
+            "Хочу обійняти тебе прямо зараз.",
+            "Твій голос — мій улюблений звук.",
+            "Коли бачу твоє ім’я в телефоні — мимоволі посміхаюсь.",
+            "Я так ціную твою доброту. Ти справжня.",
+            "З тобою навіть тиша — затишна.",
+            "Ти робиш мене кращим. І це не просто фраза.",
+            "Якби я міг, зустрів би тебе раніше.",
+            "Люблю, коли ти смієшся. Це заразно.",
+            "Ти така рідна. Навіть коли далеко.",
+            "Я хочу, щоб у тебе завжди був хороший настрій. Навіть без причини.",
+            "Інколи думаю: як мені так пощастило?",
+            "Я поважаю тебе. Не тільки люблю — поважаю.",
+            "З кожним днем ти для мене все важливіша.",
+            "Люблю, коли ти ділитись своїми думками. Я готовий слухати вічно.",
+            "Хочу піклуватись про тебе. Завжди.",
+            "Ти особлива. І для мене — найрідніша.",
+            "З тобою хочеться будувати щось справжнє.",
+            "Ти — мій спокій, коли все інше — хаос.",
+            "Мені добре просто поряд із тобою.",
+            "Дякую, що ти така, яка є. Не змінюйся.",
+            "Коли думаю про майбутнє — бачу там тебе.",
+            "Навіть звичайний день із тобою — особливий.",
+            "Люблю твої очі. І те, як ти на мене дивишся.",
+            "Мені нічого не треба, коли ти поруч.",
+            "Я серйозно. Ти мені дуже важлива.",
+            "Це тільки початок. І я не хочу, щоб він закінчувався."
+        ];
+
+        const startDate = new Date("2025-09-10T00:00:00"); // 🟢 нова дата старту
+        const today = new Date();
+        const diffTime = today - startDate;
+        const dayIndex = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+        const dayElem = document.getElementById("day");
+        const messageElem = document.getElementById("message");
+
+        if (dayIndex < 0) {
+            dayElem.textContent = "";
+            messageElem.textContent = "Ще трохи, і почнеться наша любовна подорож! 🕒";
+        } else if (dayIndex < messages.length) {
+            dayElem.textContent = `День ${dayIndex + 1}:`;
+            messageElem.textContent = messages[dayIndex];
+        } else {
+            dayElem.textContent = "Цикл завершено ❤️";
+            messageElem.textContent = "Але наша історія — тільки починається...";
+        }
+    </script>
+</body>
+</html>
